@@ -1,0 +1,70 @@
+{
+  "siteId": "resistance-band-training",
+  "generatedAt": "2026-06-05T16:18:51.213255",
+  "categories": [
+    "beginner-resistance-band-training",
+    "advanced-resistance-band-training",
+    "tips-resistance-band-training",
+    "history-resistance-band-training",
+    "trending-resistance-band-training",
+    "tutorials-resistance-band-training"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-resistance-band-training",
+      "category_name": "Beginner Resistance Band Training"
+    },
+    {
+      "category_slug": "advanced-resistance-band-training",
+      "category_name": "Advanced Resistance Band Training"
+    },
+    {
+      "category_slug": "tips-resistance-band-training",
+      "category_name": "Resistance Band Training Tips"
+    },
+    {
+      "category_slug": "history-resistance-band-training",
+      "category_name": "Resistance Band Training History"
+    },
+    {
+      "category_slug": "trending-resistance-band-training",
+      "category_name": "Trending Resistance Band Training"
+    },
+    {
+      "category_slug": "tutorials-resistance-band-training",
+      "category_name": "Resistance Band Training Tutorials"
+    }
+  ],
+  "articleCount": 108,
+  "design": {
+    "site_id": "resistance-band-training",
+    "color_scheme": {
+      "name": "Purple Dream",
+      "primary": "#6b21a8",
+      "secondary": "#a855f7",
+      "accent": "#d8b4fe",
+      "background": "#faf5ff",
+      "text": "#581c87",
+      "light": "#f3e8ff"
+    },
+    "font": {
+      "name": "Roboto",
+      "family": "'Roboto', sans-serif",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');"
+    },
+    "layout": "centered-narrow",
+    "border_radius": "0px",
+    "box_shadow": "0 1px 3px rgba(0,0,0,0.1)",
+    "article_card_style": "list",
+    "header_style": "minimal",
+    "footer_style": "standard",
+    "modules": [
+      "about-widget",
+      "featured-section",
+      "social-links",
+      "category-highlights"
+    ],
+    "site_title": "Resistance Band Training Central",
+    "articles_per_row": 1
+  }
+}
